@@ -19,7 +19,6 @@
     "spagetti-s-tomatnoj-pastoj/recipe.json",
     "tykva-s-kartoshkoj-v-aerogrile/recipe.json",
     "tykva-s-medom-v-aerogrile/recipe.json",
-    "naggetsy-v-aerogrile/recipe.json",
     "kurinye-otbivnye-v-aerogrile/recipe.json",
     "krevetki-s-chesnokom-v-aerogrile/recipe.json",
     "shashlyk-iz-svininy-v-aerogrile/recipe.json",
@@ -30,6 +29,7 @@
     "myaso-po-francuzski-v-aerogrile-iz-svininy/recipe.json",
     "shashlyk-iz-kuricy-v-aerogrile/recipe.json",
     "zakuska-iz-bolgarskogo-perca-v-bekone-v-aerogrile/recipe.json",
-    "kurinoe-file-v-smetano-chesnochnom-souse-v-aerogrile/recipe.json"
+    "kurinoe-file-v-smetano-chesnochnom-souse-v-aerogrile/recipe.json",
+    "naggetsy-v-aerogrile/recipe.json"
   ]
 }
